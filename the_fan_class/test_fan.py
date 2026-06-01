@@ -11,3 +11,9 @@ fan2.set_speed(Fan.MEDIUM)
 fan2.set_radius(5)
 fan2.set_color("blue")
 fan2.set_on(False)
+
+print("Fan 1")
+fan1.display_info()
+
+print("\nFan 2")
+fan2.display_info()
