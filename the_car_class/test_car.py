@@ -6,4 +6,9 @@ def main():
     print("Accelerating:")
     for i in range(5):
         my_car.accelerate()
-        print(f"Current Speed: {my_car.get_speed()} mph"
+        print(f"Current Speed: {my_car.get_speed()} mph")
+
+    print("\nBraking:")
+    for i in range(5):
+        my_car.brake()
+        print(f"Current Speed: {my_car.get_speed()} mph")
