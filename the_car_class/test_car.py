@@ -12,3 +12,7 @@ def main():
     for i in range(5):
         my_car.brake()
         print(f"Current Speed: {my_car.get_speed()} mph")
+
+
+if __name__ == "__main__":
+    main()
